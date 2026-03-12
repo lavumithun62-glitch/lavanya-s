@@ -1,0 +1,217 @@
+'''Task 1 
+print the following output using sep and end
+Expected output;
+Hello World Welcome Python
+Laptop  | Mouse |Keyboard
+'''
+print("Hello world ", end=" ")
+print("Welcome Python")
+print("Laptop","Mouse","keyboard",sep="|")
+
+'''
+Task 2 - Variables
+create variables:
+name = " Ravi"
+age  =  22
+city = "Chennai"
+print them in one line separated by
+Example output;
+Ravi-22-Chennai
+'''
+name ="Ravi"
+age =22
+city = "Chennai"
+print(name, age,city,sep="_")
+
+'''
+Task 3- Multiple Assignment
+Assign Values using multiple assignment
+name ="Meena"
+age  = 20
+student = True
+print the output.
+
+'''
+(name, age , student)=("Meena",20,True)
+print(name,age,student)
+
+
+'''
+Task 4 - Indexing
+Given:
+word ="phthon"
+print
+First letter
+Third letter
+Last letter
+'''
+word ="python"
+print(word[0])
+print(word[2])
+print(word[-1])
+
+
+'''
+Task 5- Arithmetic operators
+calculate and print
+25 + 10
+50 -20
+8 * 5
+100 / 10
+10 % 3
+2 ** 4
+20 // 3
+'''
+print(25 + 10)   # output : 35
+print(50 -20)    # output : 30
+print(8 * 5)     # output : 40
+print(100 / 10)  # output : 10.0
+print(10 % 3)    # output : 1
+print(2 ** 4)    # output : 16
+print(20 // 3)   # output :6
+
+Task 6 - BODMAS Expression
+Find the result:
+print(3 + 2 * 5 ** 2)
+Ask the team to predict the answer first, then run the code.
+
+'''
+# answer : 53
+print(3 + 2 * 5 ** 2)
+
+
+'''
+Task 7 - Assignment Operator
+num = 50
+num += 25
+print the final value.
+Then try:
+num =  100
+num /= 10
+print the result.
+'''
+num = 50
+num += 25
+print(num)  # output:75
+
+
+num = 100
+num /= 10
+print(num) # output : 10.0
+
+
+'''
+
+Task 8 - Comparison operators
+print the result of the following:
+10 > 5
+20 < 15
+5 == 5
+10 ! = 8
+7 >= 7
+6 <= 2
+
+'''
+print(10 > 5)   # output : True
+print(20 < 15)  # output : false
+print(5 == 5)   # output : True
+print(10 !=8)   # output : True
+print(7 >= 7)   # output : True
+print(6 <= 2)   # output : false
+
+
+'''
+Task 9 - string comparison
+a ="apple"
+b = "apple"
+check:
+print(a ==b)
+ASK the team why the result is False.
+'''
+a ="apple"
+b ="Apple"
+print(a == b) # ouput: false
+# Reason : The result is false because python string comparison is case- sensitive,
+
+
+'''
+Task 10 - logical operators
+find the output:
+print(10 > 5 and 5 == 5)
+print (5 > 10 or 10 ==10)
+print (not(5 > 2 ))
+
+'''
+print(10 > 5 and 5 == 5)   # output : true
+print(5 > 10 or 10 ==10)   # output : true
+print(not(5 > 2))          # output :  false
+
+
+'''
+Task 11 - Membership Operators
+numbers =[10,20,30,40,50]
+check:
+20 in numbers
+60 in numbers
+30 not in numbers
+'''
+numbers = [10,20,30,40,50]
+print(20 in numbers)   # output: True
+print(60 in numbers)   # output : False
+print(30 not in numbers)# output :False
+
+
+'''
+Task 12- swap variables
+a = 10
+b = 20
+swap the values  using single line swap
+Expected output:
+a = 20
+b = 10
+'''
+a = 10
+b = 20
+a,b = b,a
+print("a =", a)  # output: 20
+print("b =", b)  # output: 10
+
+
+'''
+Task 13 - Bitwise XOR
+a = 6
+b = 3
+print:
+a ^ b
+Ask them to check the binary calculation.
+'''
+a = 6
+b = 3
+print( a ^ b) # output : 5
+
+#binary calculation
+# a = 6 --> 110
+# b = 3 --> 011
+#-------------------
+#XOR(^) = 101 (Binary value)
+#       = 5   (decimal value)
+
+'''
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
